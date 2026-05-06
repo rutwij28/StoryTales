@@ -6,7 +6,7 @@ import json
 try:
     from director import get_shot_list
     from narrator import generate_audio_for_scene
-except ImportError as e:
+except Exception as e:
     print(f"Error: Could not import functions. {e}")
     print("Make sure 'director.py' and 'narrator.py' are in the same folder.")
     exit()

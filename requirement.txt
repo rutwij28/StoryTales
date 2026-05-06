@@ -7,3 +7,5 @@ accelerate>=0.27.0
 streamlit>=1.31.0
 pyngrok
 opencv-python
+Pillow>=10.0.0
+ffmpeg-python>=0.2.0
