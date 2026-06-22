@@ -24,6 +24,10 @@ wheels/
 .ipynb_checkpoints
 *.ipynb
 
+# Streamlit local files
+.streamlit/secrets.toml
+streamlit.*.log
+
 # Environments
 .env
 .venv
@@ -45,3 +49,4 @@ Thumbs.db
 temp_scenes/
 *.mp4
 *.png
+!hero-castle.png
